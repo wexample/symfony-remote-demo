@@ -1,6 +1,6 @@
 # symfony-remote-demo
 
-Version: 2.0.17
+Version: 2.0.18
 
 Demo remotes showing every state on the symfony-remote-ds screen
 
