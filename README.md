@@ -1,6 +1,6 @@
 # symfony-remote-demo
 
-Version: 3.0.0
+Version: 3.0.1
 
 Demo remotes showing every state on the symfony-remote-ds screen
 
